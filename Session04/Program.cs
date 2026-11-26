@@ -203,6 +203,25 @@ namespace Session04
             }
 
             #endregion
+
+            #region Question 12
+
+            //Write a method PrintAllTitles(params string[] titles) that prints each title on its own line.
+            //Call it with three book titles.
+            static void PrintAllTitles(params string[] titles)
+            {
+                foreach (string title in titles)
+                {
+                    Console.WriteLine($"Book: {title}");
+                }
+            }
+
+            static void Main000()
+            {
+                PrintAllTitles("Clean Code", "Refactoring", "Design Patterns");
+            }
+
+            #endregion
         }
     }
 }
