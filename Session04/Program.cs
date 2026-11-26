@@ -165,6 +165,26 @@ namespace Session04
 
 
             #endregion
+
+            #region Question 10
+
+            //Write a method PrintBookInfo(string title, int pages = 300) where pages is optional.
+            //Call it once with only a title, and once passing both a title and pages.
+
+
+
+            static void PrintBookInfo(string title, int pages = 300)
+            {
+                Console.WriteLine($"Book: {title}, Pages: {pages}");
+            }
+
+            static void Mainnnnn()
+            {
+                PrintBookInfo("Clean Code");
+
+                PrintBookInfo("Refactoring", 450);
+            }
+            #endregion
         }
     }
 }
