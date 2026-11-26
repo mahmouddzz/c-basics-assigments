@@ -39,6 +39,18 @@ namespace Session04
 
             #endregion
 
+            #region Question 04
+
+            //Write a method PrintBookTitle(string title) that prints "Book title: " + title. Call it with "Clean Code".
+
+            static void PrintBookTitle(string title)
+            {
+                Console.WriteLine($"Book title: {title}");
+            }
+
+            PrintBookTitle("Clean Code");
+
+            #endregion
         }
     }
 }
