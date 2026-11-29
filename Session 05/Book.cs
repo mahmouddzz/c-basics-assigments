@@ -11,7 +11,10 @@ namespace Session_05
         private string password = "secret";
 
         // Added internal field 
-        internal int copiesInStock = 5; 
+        internal int copiesInStock = 5;
+
+        //Add a public string Title; field to Book.
+        public string Title { get; set; }
     }
 
 

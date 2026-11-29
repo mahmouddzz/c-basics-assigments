@@ -1,4 +1,6 @@
-﻿namespace Session_05
+﻿using System.Drawing;
+
+namespace Session_05
 {
     internal class Program
     {
@@ -25,6 +27,17 @@
 
             #endregion
 
+            #region Question 03
+
+            //Set it and print it from Main.
+
+            Book book3 = new Book();
+            book3.Title = "The Great Gatsby";
+            Console.WriteLine(book3.Title);
+
+
+            #endregion
+
         }
-    }
+}
 }
