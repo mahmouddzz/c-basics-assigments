@@ -9,5 +9,10 @@ namespace Session_05
 
        // Add a private string password = "secret"; field to a Book class.
         private string password = "secret";
+
+        // Added internal field 
+        internal int copiesInStock = 5; 
     }
+
+
 }

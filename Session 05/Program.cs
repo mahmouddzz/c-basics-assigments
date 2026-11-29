@@ -15,6 +15,16 @@
 
             #endregion
 
+            #region Question 02
+
+            //Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile? Why ?
+
+            Book book2 = new Book();
+
+            Console.WriteLine(book2.copiesInStock); // This will compile successfully because the copiesInstock is am internal
+
+            #endregion
+
         }
     }
 }
