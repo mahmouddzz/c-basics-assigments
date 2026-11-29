@@ -83,6 +83,19 @@ namespace Session_05
 
             #endregion
 
+            #region Question 08
+
+            //Given string genreText = "Science";, convert it into a Genre value using Enum.Parse() and print the result. 
+
+            string genreText = "Science";
+
+            Genre genre2= (Genre)Enum.Parse(typeof(Genre), genreText);
+
+            Console.WriteLine(genre2);
+
+
+            #endregion
+
 
         }
     }
