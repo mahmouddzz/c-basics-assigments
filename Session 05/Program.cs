@@ -73,6 +73,17 @@ namespace Session_05
 
 
             #endregion
+
+            #region Question 07 
+
+            //Given Genre genre = Genre.Fiction;, convert it into a string using ToString() and print it.
+
+            string genreString = Genre.Fiction.ToString();
+            Console.WriteLine(genreString);
+
+            #endregion
+
+
         }
     }
 }
